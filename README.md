@@ -1,5 +1,5 @@
 # SoundShapesServer
 A custom server for Sound Shapes
 
-## API
-The API is currently in a very in-development state, so expect breaking changes.
+## Important information
+Development of this project has moved to [this repository](https://gitlab.com/soundshaper/soundshapesserver) on GitLab!
